@@ -58,8 +58,9 @@ GoogleService-Info.plist
 
 repomix-output.xml
 .serena/cache
-plans/**/*
-!plans/templates/*
+# plans - allow all (was previously ignored)
+# plans/**/*
+# !plans/templates/*
 screenshots/*
 docs/screenshots/*
 docs/research/*
